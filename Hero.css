@@ -1,0 +1,174 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 8%;
+  background: linear-gradient(to right, #fffaf6, #ffffff);
+  overflow: hidden;
+}
+
+.hero-left {
+  flex: 1;
+  max-width: 560px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: #f7ede4;
+  color: #b88b6a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.hero-left h1 {
+  font-size: 4.3rem;
+  line-height: 1.1;
+  color: #111;
+  margin-bottom: 25px;
+}
+
+.hero-text {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.shop-btn,
+.collection-btn {
+  padding: 15px 34px;
+  border-radius: 40px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.35s ease;
+}
+
+.shop-btn {
+  background: #111;
+  color: #fff;
+}
+
+.shop-btn:hover {
+  background: #b88b6a;
+  transform: translateY(-3px);
+}
+
+.collection-btn {
+  border: 2px solid #111;
+  color: #111;
+  background: transparent;
+}
+
+.collection-btn:hover {
+  background: #111;
+  color: #fff;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-right img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 25px;
+  object-fit: cover;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease;
+}
+
+.hero-right img:hover {
+  transform: scale(1.03);
+}
+.hero {
+  animation: fadeUp 0.9s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 90px 6%;
+    gap: 50px;
+  }
+
+  .hero-left {
+    max-width: 100%;
+  }
+
+  .hero-left h1 {
+    font-size: 3.2rem;
+  }
+
+  .hero-text {
+    margin: 0 auto 35px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-right {
+    justify-content: center;
+  }
+
+  .hero-right img {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 70px 5%;
+  }
+
+  .hero-left h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-tag {
+    font-size: 0.8rem;
+    padding: 8px 16px;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .shop-btn,
+  .collection-btn {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .hero-right img {
+    max-width: 100%;
+    border-radius: 20px;
+  }
+}

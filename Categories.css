@@ -1,0 +1,131 @@
+.categories {
+  padding: 100px 8%;
+  background: #fff;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header p {
+  color: #b88b6a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-size: 3rem;
+  color: #111;
+  font-weight: 700;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.category-card {
+  height: 320px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #fdf8f4, #f5ede7);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.category-card h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.category-card span {
+  color: #b88b6a;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .categories {
+    padding: 70px 5%;
+  }
+}
+
+  .section-header h2{
+  font-size: 3rem;
+  color: #111;
+  font-weight: 700;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.category-card {
+  height: 320px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #fdf8f4, #f5ede7);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.category-card h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.category-card span {
+  color: #b88b6a;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .categories {
+    padding: 70px 5%;
+  }
+
+  .section-header h2 {
+    font-size: 2.3rem;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    height: 260px;
+  }
+}
